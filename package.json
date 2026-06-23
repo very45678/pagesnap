@@ -1,0 +1,23 @@
+{
+  "name": "pagesnap",
+  "version": "1.0.0",
+  "description": "PDF to image converter web app",
+  "main": "server/index.js",
+  "scripts": {
+    "start": "node server/index.js"
+  },
+  "keywords": [
+    "pdf",
+    "image",
+    "converter"
+  ],
+  "license": "MIT",
+  "dependencies": {
+    "archiver": "^8.0.0",
+    "express": "^5.2.1",
+    "multer": "^2.1.1",
+    "pdf-to-img": "^6.1.0",
+    "sharp": "^0.34.5",
+    "uuid": "^14.0.0"
+  }
+}

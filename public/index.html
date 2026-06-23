@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>PageSnap - PDF 转图片</title>
+  <link rel="stylesheet" href="/css/style.css">
+</head>
+<body>
+  <div class="container">
+    <header>
+      <h1>PageSnap</h1>
+      <p class="subtitle">将 PDF 所有页面合并为一张长图，适合手机浏览</p>
+    </header>
+
+    <main>
+      <!-- 上传区域 -->
+      <div class="upload-zone" id="uploadZone">
+        <div class="upload-content">
+          <div class="upload-icon">
+            <svg width="64" height="64" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+              <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/>
+              <polyline points="17 8 12 3 7 8"/>
+              <line x1="12" y1="3" x2="12" y2="15"/>
+            </svg>
+          </div>
+          <p class="upload-text">拖拽 PDF 文件到此处</p>
+          <p class="upload-hint">或</p>
+          <button class="btn btn-primary" id="selectBtn">选择 PDF 文件</button>
+          <input type="file" id="fileInput" accept=".pdf,application/pdf" hidden>
+          <p class="upload-limit">支持最大 50MB 的 PDF 文件</p>
+        </div>
+      </div>
+
+      <!-- 进度区域 -->
+      <div class="progress-section" id="progressSection" hidden>
+        <div class="progress-bar-container">
+          <div class="progress-bar" id="progressBar"></div>
+        </div>
+        <p class="progress-text" id="progressText">正在转换...</p>
+      </div>
+
+      <!-- 错误提示 -->
+      <div class="error-section" id="errorSection" hidden>
+        <p class="error-text" id="errorText"></p>
+        <button class="btn btn-outline" id="retryBtn">重新选择</button>
+      </div>
+
+      <!-- 结果区域 -->
+      <div class="result-section" id="resultSection" hidden>
+        <div class="result-header">
+          <h2>转换完成</h2>
+          <span class="result-info" id="resultInfo"></span>
+        </div>
+        <div class="result-actions">
+          <button class="btn btn-primary" id="downloadBtn">下载</button>
+          <button class="btn btn-outline" id="convertAgainBtn">继续转换</button>
+        </div>
+        <div class="image-container" id="imageContainer" hidden></div>
+      </div>
+    </main>
+
+    <footer>
+      <p>PageSnap &mdash; PDF 转图片工具</p>
+    </footer>
+  </div>
+
+  <script src="/js/app.js"></script>
+</body>
+</html>

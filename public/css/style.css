@@ -1,0 +1,219 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif;
+  background: #f0f2f5;
+  color: #333;
+  min-height: 100vh;
+}
+
+.container {
+  max-width: 960px;
+  margin: 0 auto;
+  padding: 40px 20px;
+}
+
+/* Header */
+header {
+  text-align: center;
+  margin-bottom: 40px;
+}
+
+header h1 {
+  font-size: 2.5rem;
+  font-weight: 800;
+  color: #1a73e8;
+  letter-spacing: -1px;
+}
+
+.subtitle {
+  color: #666;
+  margin-top: 8px;
+  font-size: 1.05rem;
+}
+
+/* Upload Zone */
+.upload-zone {
+  border: 2px dashed #c4c4c4;
+  border-radius: 16px;
+  padding: 48px 24px;
+  text-align: center;
+  background: #fff;
+  transition: all 0.3s ease;
+  cursor: pointer;
+}
+
+.upload-zone:hover {
+  border-color: #1a73e8;
+  background: #f8faff;
+}
+
+.upload-zone.dragover {
+  border-color: #1a73e8;
+  background: #e8f0fe;
+  transform: scale(1.01);
+}
+
+.upload-icon {
+  color: #999;
+  margin-bottom: 16px;
+}
+
+.upload-zone.dragover .upload-icon {
+  color: #1a73e8;
+}
+
+.upload-text {
+  font-size: 1.2rem;
+  font-weight: 600;
+  color: #444;
+  margin-bottom: 12px;
+}
+
+.upload-hint {
+  color: #999;
+  margin-bottom: 16px;
+}
+
+.upload-limit {
+  color: #aaa;
+  font-size: 0.85rem;
+  margin-top: 16px;
+}
+
+/* Buttons */
+.btn {
+  padding: 10px 24px;
+  border-radius: 8px;
+  font-size: 0.95rem;
+  font-weight: 600;
+  cursor: pointer;
+  transition: all 0.2s;
+  border: none;
+}
+
+.btn-primary {
+  background: #1a73e8;
+  color: #fff;
+}
+
+.btn-primary:hover {
+  background: #1557b0;
+}
+
+.btn-outline {
+  background: #fff;
+  color: #1a73e8;
+  border: 1.5px solid #1a73e8;
+}
+
+.btn-outline:hover {
+  background: #f0f6ff;
+}
+
+/* Progress */
+.progress-section {
+  background: #fff;
+  border-radius: 12px;
+  padding: 32px;
+  text-align: center;
+  margin-top: 24px;
+}
+
+.progress-bar-container {
+  width: 100%;
+  height: 8px;
+  background: #e8e8e8;
+  border-radius: 4px;
+  overflow: hidden;
+  margin-bottom: 16px;
+}
+
+.progress-bar {
+  width: 0;
+  height: 100%;
+  background: linear-gradient(90deg, #1a73e8, #4a9ff5);
+  border-radius: 4px;
+  animation: progressPulse 1.5s ease-in-out infinite;
+}
+
+@keyframes progressPulse {
+  0%, 100% { opacity: 1; }
+  50% { opacity: 0.6; }
+}
+
+.progress-text {
+  color: #666;
+  font-size: 0.95rem;
+}
+
+/* Error */
+.error-section {
+  background: #fff;
+  border-radius: 12px;
+  padding: 32px;
+  text-align: center;
+  margin-top: 24px;
+  border: 1px solid #ffcdd2;
+}
+
+.error-text {
+  color: #d32f2f;
+  margin-bottom: 16px;
+}
+
+/* Result */
+.result-section {
+  margin-top: 24px;
+}
+
+.result-header {
+  display: flex;
+  align-items: baseline;
+  gap: 12px;
+  margin-bottom: 20px;
+}
+
+.result-header h2 {
+  font-size: 1.4rem;
+  color: #333;
+}
+
+.result-info {
+  color: #666;
+  font-size: 0.95rem;
+}
+
+.result-actions {
+  display: flex;
+  gap: 12px;
+  margin-bottom: 24px;
+}
+
+/* Single Image Display */
+.image-container {
+  background: #fff;
+  border-radius: 12px;
+  overflow: hidden;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.08);
+  display: flex;
+  justify-content: center;
+}
+
+.image-container img {
+  max-width: 100%;
+  height: auto;
+  display: block;
+}
+
+/* Footer */
+footer {
+  text-align: center;
+  margin-top: 48px;
+  color: #bbb;
+  font-size: 0.85rem;
+}
